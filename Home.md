@@ -1,3 +1,12 @@
+![java-ee-gaurdian_duke-1280x720](https://github.com/user-attachments/assets/a882cf57-bc0b-4893-8919-0a62b522ba64)
+
+***
+***
+***
+***
+
+![javaee1](https://github.com/user-attachments/assets/ff43f920-3a82-4110-939e-cf7489dd1590)
+
 # Java EE
 
 ***
