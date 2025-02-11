@@ -9,6 +9,26 @@
 
 # [Java EE](https://en.wikipedia.org/wiki/Jakarta_EE)
 
+* [Beginning EJB in Java EE 8. Building Applications with Enterprise JavaBeans](https://github.com/user-attachments/files/18754944/Rathod.C.Wetherbee.J.Nardone.M.Kodali.R.-.Beginning.EJB.in.Java.EE.8.Building.Applications.with.Enterprise.JavaBeans.-.2018.pdf)
+
+* [Java EE 7. The Big Picture](https://github.com/user-attachments/files/18754962/Dr.Danny.Coward.-.Java.EE.7.The.Big.Picture.-.2015.pdf)
+
+* [Beginning Java EE 7 (The Expert's Voice in Java)](https://github.com/user-attachments/files/18755000/Goncalves.A.-.Beginning.Java.EE.7.The.Expert.s.Voice.in.Java.-.2013.pdf)
+
+* [Java Platform, Enterprise Edition](https://github.com/user-attachments/files/18755018/Java.Platform.Enterprise.Edition.pdf)
+
+* [Introducing Java EE 7 (The Expert's Voice in Java)](https://github.com/user-attachments/files/18755039/Juneau.J.-.Introducing.Java.EE.7.The.Expert.s.Voice.in.Java.-.2014.pdf)
+
+* [Java EE 7 Recipes (The Expert's Voice in Java)](https://github.com/user-attachments/files/18755049/Juneau.J.-.Java.EE.7.Recipes.The.Expert.s.Voice.in.Java.-.2013.pdf)
+
+* [Pro JPA 2 in Java EE 8, 3rd Edition](https://github.com/user-attachments/files/18755060/Keith.M.Schincariol.M.Nardone.M.-.Pro.JPA.2.in.Java.EE.8.3rd.Edition.-.2018.pdf)
+
+* [Java EE Development with Eclipse](https://github.com/user-attachments/files/18755068/Kulkarni.R.-.Java.EE.Development.with.Eclipse.Second.Edition.-.2015.pdf)
+
+* [Java EE 7 First Look](https://github.com/user-attachments/files/18755095/NDJOBO.Armel.Fabrice.-.Java.EE.7.First.Look.-.2013.pdf)
+
+* [Java EE 7 Developer Handbook](https://github.com/user-attachments/files/18755097/Peter.A.Pilgrim.-.Java.EE.7.Developer.Handbook.-.2013.pdf)
+
 ***
 ***
 
