@@ -1,5 +1,3 @@
-![javaeex](https://github.com/user-attachments/assets/2a3e174e-70b8-4e4e-aa54-787189945abf)
-
 # Java EE
 
 ***
