@@ -45,3 +45,17 @@
 ![129191080-723b3b46-4e0b-4aa5-8eb9-654c2c025b18](https://github.com/user-attachments/assets/64d56903-9662-4cb8-99a6-605cb69fc555)
 
 ### [Spring Boot](https://en.wikipedia.org/wiki/Spring_Boot)
+
+* [Spring Boot 3 Recipes](https://github.com/user-attachments/files/18755905/Deinum.M.-.Spring.Boot.3.Recipes.-.2024.pdf)
+
+* [Pro Spring Boot (The Expert's Voice in Spring)](https://github.com/user-attachments/files/18756023/Felipe.Gutierrez.-.Pro.Spring.Boot.The.Expert.s.Voice.in.Spring.-.2016.pdf)
+
+* [Spring Boot Messaging Messaging APIs for Enterprise and Integration Solutions](https://github.com/user-attachments/files/18756122/Gutierrez.F.-.Spring.Boot.Messaging.Messaging.APIs.for.Enterprise.and.Integration.Solutions.-.2017.PDF)
+
+* [Mastering Spring Boot](https://github.com/user-attachments/files/18756168/Meric.Ahmet.-.Mastering.Spring.Boot.3.0.-.2024.pdf)
+
+* [Spring Boot 3.0 Cookbook](https://github.com/user-attachments/files/18756194/Puig.Felip.Miguel.-.Spring.Boot.3.0.Cookbook.-.2024.pdf)
+
+* [Learning Spring Boot](https://github.com/user-attachments/files/18756216/Turnquist.G.L.-.Learning.Spring.Boot.3.0.3rd.Edition.-.2022.pdf)
+
+* [Spring Boot in Action](https://github.com/user-attachments/files/18756219/Walls.C.-.Spring.Boot.in.Action.-.2015.pdf)
