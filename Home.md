@@ -1,3 +1,5 @@
+![komori_senshi_by_laietano_dj2jc1x-fullview](https://github.com/user-attachments/assets/b46d0dbc-8ace-4d6a-ac1d-af5787f78fc4)
+
 ![java-ee-gaurdian_duke-1280x720](https://github.com/user-attachments/assets/a882cf57-bc0b-4893-8919-0a62b522ba64)
 
 ***
