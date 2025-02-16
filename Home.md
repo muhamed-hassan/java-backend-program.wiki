@@ -54,6 +54,8 @@
 
 * [Spring 6 Recipes. A Problem-Solution Approach to Spring Framework](https://github.com/user-attachments/files/18755605/Deinum.M.Rubio.D.Long.J.-.Spring.6.Recipes.A.Problem-Solution.Approach.to.Spring.Framework.5th.Edition.-.2023.pdf)
 
+* [Spring MVC Cookbook](https://github.com/user-attachments/files/18813934/Spring.MVC.Cookbook.pdf)
+
 ***
 
 ![129191080-723b3b46-4e0b-4aa5-8eb9-654c2c025b18](https://github.com/user-attachments/assets/64d56903-9662-4cb8-99a6-605cb69fc555)
