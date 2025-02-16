@@ -41,6 +41,8 @@
 
 * [RESTful Java with JAX-RS 2.0](https://github.com/user-attachments/files/18813919/RESTful.Java.with.JAX-RS.2.0.2nd.Edition.pdf)
 
+* [EJB 3 in Action](https://github.com/user-attachments/files/18813932/EJB.3.in.Action.pdf)
+
 ***
 ***
 
