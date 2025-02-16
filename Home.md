@@ -31,6 +31,16 @@
 
 * [Java EE 7 Developer Handbook](https://github.com/user-attachments/files/18755097/Peter.A.Pilgrim.-.Java.EE.7.Developer.Handbook.-.2013.pdf)
 
+* [High Performance Java Persistence](https://github.com/user-attachments/files/18813912/High-Performance.Java.Persistence.pdf)
+
+* [Java Persistence with Hibernate](https://github.com/user-attachments/files/18813915/Java.Persistence.with.Hibernate.pdf)
+
+* [JAX-RS - Java™ API for RESTful](https://github.com/user-attachments/files/18813917/JAX-RS.-.Java.API.for.RESTful.pdf)
+
+* [Mastering the Java™ Persistence API](https://github.com/user-attachments/files/18813918/Mastering-the-Java.-Persistence-API.pdf)
+
+* [RESTful Java with JAX-RS 2.0](https://github.com/user-attachments/files/18813919/RESTful.Java.with.JAX-RS.2.0.2nd.Edition.pdf)
+
 ***
 ***
 
