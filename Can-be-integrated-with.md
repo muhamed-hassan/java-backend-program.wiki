@@ -1,3 +1,10 @@
+# IDE:
+
+![0_LNOw5WaZ0uzvJwLG](https://github.com/user-attachments/assets/89ce6de1-00c1-4255-a9a3-1a98a108cd70)
+
+***
+***
+
 # Spring stack:
 
 ![230324599-295fff09-864e-47cd-b42b-d492ad8a805a](https://user-images.githubusercontent.com/17825804/232294298-84bd92ea-d6d0-45fd-9fe4-0dfb6b4ea0a9.png)
