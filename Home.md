@@ -11,6 +11,8 @@
 
 # [Java EE](https://en.wikipedia.org/wiki/Jakarta_EE)
 
+## [Java EE API documentation](https://docs.oracle.com/javaee/7/api/)
+
 * [Beginning EJB in Java EE 8. Building Applications with Enterprise JavaBeans](https://github.com/user-attachments/files/18754944/Rathod.C.Wetherbee.J.Nardone.M.Kodali.R.-.Beginning.EJB.in.Java.EE.8.Building.Applications.with.Enterprise.JavaBeans.-.2018.pdf)
 
 * [Java EE 7. The Big Picture](https://github.com/user-attachments/files/18754962/Dr.Danny.Coward.-.Java.EE.7.The.Big.Picture.-.2015.pdf)
