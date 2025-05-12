@@ -52,7 +52,7 @@
 
 ![229341050-22fd4bc8-537f-4d91-af0f-Spring Framework](https://user-images.githubusercontent.com/17825804/230324599-295fff09-864e-47cd-b42b-d492ad8a805a.png)
 
-![Spring architecture](https://github.com/user-attachments/assets/6761ed5b-c17e-441a-b83b-5f76de985053)
+![Spring architecture](https://github.com/user-attachments/assets/af76cd02-6a46-4ed6-9d75-6e34faf83660)
 
 # [Spring Framework](https://en.wikipedia.org/wiki/Spring_Framework)
 
