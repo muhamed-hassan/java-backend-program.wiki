@@ -49,6 +49,8 @@
 
 * [EJB 3 in Action](https://github.com/user-attachments/files/18813932/EJB.3.in.Action.pdf)
 
+* [Object relational mapping using JPA](https://github.com/muhamed-hassan/orm-using-jpa)
+
 ***
 ***
 
