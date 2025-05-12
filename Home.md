@@ -20,6 +20,7 @@
 * [Beginning Java EE 7 (The Expert's Voice in Java)](https://github.com/user-attachments/files/18755000/Goncalves.A.-.Beginning.Java.EE.7.The.Expert.s.Voice.in.Java.-.2013.pdf)
 
 * [Java Platform, Enterprise Edition](https://github.com/user-attachments/files/18755018/Java.Platform.Enterprise.Edition.pdf)
+  - Check CDI topics as well in those chapters {23, 24, 25, 26}
 
 * [Introducing Java EE 7 (The Expert's Voice in Java)](https://github.com/user-attachments/files/18755039/Juneau.J.-.Introducing.Java.EE.7.The.Expert.s.Voice.in.Java.-.2014.pdf)
 
