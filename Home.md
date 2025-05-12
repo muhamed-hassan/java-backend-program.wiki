@@ -9,6 +9,10 @@
 
 ![javaee1](https://github.com/user-attachments/assets/ff43f920-3a82-4110-939e-cf7489dd1590)
 
+![1739180225708](https://github.com/user-attachments/assets/3c307de5-f704-4b4a-8651-d4234ed6c6ff)
+
+![1739180234908](https://github.com/user-attachments/assets/30823292-f861-4338-8592-6d7120f60e30)
+
 # [Java EE](https://en.wikipedia.org/wiki/Jakarta_EE)
 
 ## [Java EE API documentation](https://docs.oracle.com/javaee/7/api/)
