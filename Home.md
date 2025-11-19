@@ -38,8 +38,6 @@
 
 * [High Performance Java Persistence](https://github.com/user-attachments/files/18813912/High-Performance.Java.Persistence.pdf)
 
-* [Java Persistence with Hibernate](https://github.com/user-attachments/files/18813915/Java.Persistence.with.Hibernate.pdf)
-
 * [Mastering the Java™ Persistence API](https://github.com/user-attachments/files/18813918/Mastering-the-Java.-Persistence-API.pdf)
 
 * [Object relational mapping using JPA](https://github.com/muhamed-hassan/orm-using-jpa)
