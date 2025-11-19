@@ -11,7 +11,7 @@
 
 # [Java EE](https://en.wikipedia.org/wiki/Jakarta_EE)
 
-## [Java EE API documentation](https://docs.oracle.com/javaee/7/api/)
+### [Java EE API documentation](https://docs.oracle.com/javaee/7/api/)
 
 * [Java Platform, Enterprise Edition](https://github.com/user-attachments/files/18755018/Java.Platform.Enterprise.Edition.pdf)
   - Check CDI topics as well in those chapters {23, 24, 25, 26}
@@ -50,6 +50,10 @@
 # [Spring framework](https://en.wikipedia.org/wiki/Spring_Framework)
 
 ## [Spring framework documentation](https://docs.spring.io/spring-framework/reference/index.html)
+
+### [Spring framework API documentation](https://docs.spring.io/spring-framework/docs/current/javadoc-api/)
+
+* Read a bit in [IoC](https://docs.spring.io/spring-framework/reference/core/beans.html) after discovering the framework
 
 * [Introducing Spring Framework (The Expert's Voice in Spring)](https://github.com/user-attachments/files/18755447/Gutierrez.F.-.Introducing.Spring.Framework.The.Expert.s.Voice.in.Spring.-.2014.pdf)
 
