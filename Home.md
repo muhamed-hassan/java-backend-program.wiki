@@ -14,7 +14,7 @@
 ### [Java EE API documentation](https://docs.oracle.com/javaee/7/api/)
 
 * [Java Platform, Enterprise Edition](https://github.com/user-attachments/files/18755018/Java.Platform.Enterprise.Edition.pdf)
-  - Check CDI topics as well in those chapters {23, 24, 25, 26}
+  - Check the CDI topics as well in those chapters {23, 24, 25, 26}
 
 * [Java EE 7. The Big Picture](https://github.com/user-attachments/files/18754962/Dr.Danny.Coward.-.Java.EE.7.The.Big.Picture.-.2015.pdf)
 
@@ -30,15 +30,17 @@
 
 * [Java EE Development with Eclipse](https://github.com/user-attachments/files/18755068/Kulkarni.R.-.Java.EE.Development.with.Eclipse.Second.Edition.-.2015.pdf)
 
+* [Contexts and dependency injection](https://github.com/user-attachments/files/23630376/Contexts.and.Dependency.Injection.pdf)
+
+* [JAX-RS - Java™ API for RESTful](https://github.com/user-attachments/files/18813917/JAX-RS.-.Java.API.for.RESTful.pdf)
+
+* [RESTful Java with JAX-RS 2.0](https://github.com/user-attachments/files/18813919/RESTful.Java.with.JAX-RS.2.0.2nd.Edition.pdf)
+
 * [Beginning EJB in Java EE 8. Building Applications with Enterprise JavaBeans](https://github.com/user-attachments/files/18754944/Rathod.C.Wetherbee.J.Nardone.M.Kodali.R.-.Beginning.EJB.in.Java.EE.8.Building.Applications.with.Enterprise.JavaBeans.-.2018.pdf)
 
 * [EJB 3 in Action](https://github.com/user-attachments/files/18813932/EJB.3.in.Action.pdf)
 
 * [Object relational mapping using JPA](https://github.com/muhamed-hassan/orm-using-jpa)
-
-* [JAX-RS - Java™ API for RESTful](https://github.com/user-attachments/files/18813917/JAX-RS.-.Java.API.for.RESTful.pdf)
-
-* [RESTful Java with JAX-RS 2.0](https://github.com/user-attachments/files/18813919/RESTful.Java.with.JAX-RS.2.0.2nd.Edition.pdf)
 
 ***
 ***
