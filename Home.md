@@ -34,12 +34,6 @@
 
 * [EJB 3 in Action](https://github.com/user-attachments/files/18813932/EJB.3.in.Action.pdf)
 
-* [Pro JPA 2 in Java EE 8, 3rd Edition](https://github.com/user-attachments/files/18755060/Keith.M.Schincariol.M.Nardone.M.-.Pro.JPA.2.in.Java.EE.8.3rd.Edition.-.2018.pdf)
-
-* [High Performance Java Persistence](https://github.com/user-attachments/files/18813912/High-Performance.Java.Persistence.pdf)
-
-* [Mastering the Java™ Persistence API](https://github.com/user-attachments/files/18813918/Mastering-the-Java.-Persistence-API.pdf)
-
 * [Object relational mapping using JPA](https://github.com/muhamed-hassan/orm-using-jpa)
 
 * [JAX-RS - Java™ API for RESTful](https://github.com/user-attachments/files/18813917/JAX-RS.-.Java.API.for.RESTful.pdf)
