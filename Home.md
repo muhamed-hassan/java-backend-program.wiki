@@ -12,6 +12,16 @@
   - [Relational databases foundation](https://github.com/muhamed-hassan/relational_dbms_foundation)
   - [ORM using JPA](https://github.com/muhamed-hassan/orm-using-jpa)
 
+* [Web service](https://en.wikipedia.org/wiki/Web_service)
+
+  - [RMM](https://github.com/muhamed-hassan/rmm)
+  - [REST](https://en.wikipedia.org/wiki/Representational_state_transfer)
+  - [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol)
+  - [MIME Types](https://en.wikipedia.org/wiki/Media_type)
+  - [JSON](https://en.wikipedia.org/wiki/JSON)
+  - [URL](https://en.wikipedia.org/wiki/URL)
+  - [Template of REST Endpoint Design](https://github.com/muhamed-hassan/system_integration_poc/wiki/Template-of-REST-Endpoint-Design)
+
 * Working with messaging:
   - TODO
 
