@@ -23,8 +23,7 @@
 
 * [GlassFish](https://en.wikipedia.org/wiki/GlassFish) and [apache tomcat](https://en.wikipedia.org/wiki/Apache_Tomcat) application servers
 
-* Working with messaging:
-  - TODO
+* [Working with messaging](https://github.com/muhamed-hassan/messaging_foundation)
 
 * [Development framework references](https://github.com/muhamed-hassan/java-backend-program/wiki/Development-framework-references)
 
