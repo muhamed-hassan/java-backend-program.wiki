@@ -21,6 +21,8 @@
   - [URL](https://en.wikipedia.org/wiki/URL)
   - [Template of REST Endpoint Design](https://github.com/muhamed-hassan/system_integration_poc/wiki/Template-of-REST-Endpoint-Design)
 
+* [GlassFish](https://en.wikipedia.org/wiki/GlassFish) and [apache tomcat](https://en.wikipedia.org/wiki/Apache_Tomcat) application servers
+
 * Working with messaging:
   - TODO
 
