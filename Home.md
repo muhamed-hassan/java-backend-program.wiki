@@ -1,5 +1,20 @@
 ![komori_senshi_by_laietano_dj2jc1x-fullview](https://github.com/user-attachments/assets/b46d0dbc-8ace-4d6a-ac1d-af5787f78fc4)
 
+# Prerequisites:
+
+* [Java programming language](https://github.com/muhamed-hassan/java-dev-foundation)
+
+***
+
+# [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
+
+* Working with databases:
+  - [Relational databases foundation](https://github.com/muhamed-hassan/relational_dbms_foundation)
+  - [ORM using JPA](https://github.com/muhamed-hassan/orm-using-jpa)
+
+* Working with messaging:
+  - TODO
+
 ***
 ***
 
