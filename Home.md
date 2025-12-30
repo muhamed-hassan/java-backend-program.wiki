@@ -13,7 +13,6 @@
   - [ORM using JPA](https://github.com/muhamed-hassan/orm-using-jpa)
 
 * [Web service](https://en.wikipedia.org/wiki/Web_service)
-
   - [RMM](https://github.com/muhamed-hassan/rmm)
   - [REST](https://en.wikipedia.org/wiki/Representational_state_transfer)
   - [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol)
@@ -24,6 +23,8 @@
 
 * Working with messaging:
   - TODO
+
+* [Development framework references](https://github.com/muhamed-hassan/java-backend-program/wiki/Development-framework-references)
 
 ***
 ***
