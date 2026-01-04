@@ -28,6 +28,12 @@
 * [Development framework references](https://github.com/muhamed-hassan/java-backend-program/wiki/Development-framework-references)
 
 ***
+
+# Examples:
+
+* [CRUD operations example using a RESTful web service](https://github.com/muhamed-hassan/customer-service-api)
+
+***
 ***
 
 ![210921205721-anonymous-hacker-masks](https://github.com/user-attachments/assets/a3b00e88-7e27-4c6d-bc5d-8d95963d03bd)
