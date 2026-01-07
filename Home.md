@@ -12,6 +12,8 @@
   - [Relational databases foundation](https://github.com/muhamed-hassan/relational_dbms_foundation)
   - [ORM using JPA](https://github.com/muhamed-hassan/orm-using-jpa)
 
+* [What is XML?](https://en.wikipedia.org/wiki/XML)
+
 * [Web service](https://en.wikipedia.org/wiki/Web_service)
   - [RMM](https://github.com/muhamed-hassan/rmm)
   - [REST](https://en.wikipedia.org/wiki/Representational_state_transfer)
