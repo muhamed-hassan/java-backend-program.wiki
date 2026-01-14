@@ -71,8 +71,6 @@
 
 * [Pro Spring Boot (The Expert's Voice in Spring)](https://github.com/user-attachments/files/18756023/Felipe.Gutierrez.-.Pro.Spring.Boot.The.Expert.s.Voice.in.Spring.-.2016.pdf)
 
-* [Spring Boot Messaging Messaging APIs for Enterprise and Integration Solutions](https://github.com/user-attachments/files/18756122/Gutierrez.F.-.Spring.Boot.Messaging.Messaging.APIs.for.Enterprise.and.Integration.Solutions.-.2017.PDF)
-
 * [Mastering Spring Boot](https://github.com/user-attachments/files/18756168/Meric.Ahmet.-.Mastering.Spring.Boot.3.0.-.2024.pdf)
 
 * [Spring Boot 3.0 Cookbook](https://github.com/user-attachments/files/18756194/Puig.Felip.Miguel.-.Spring.Boot.3.0.Cookbook.-.2024.pdf)
