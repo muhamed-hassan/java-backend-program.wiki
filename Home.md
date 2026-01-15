@@ -16,7 +16,9 @@
 
 * [What is a web service?](https://github.com/muhamed-hassan/safe_planet/wiki/What-is-a-web-service%3F)
 
-* [Template of REST Endpoint Design](https://github.com/muhamed-hassan/system_integration_poc/wiki/Template-of-REST-Endpoint-Design)
+* [Template of integration contract](https://github.com/muhamed-hassan/safe_planet/wiki/Template-of-integration-contract)
+
+* [Template for software architecture of the backend](https://github.com/muhamed-hassan/safe_planet/wiki/Architectural-Components#a-template-for-software-architecture-of-the-backend)
 
 * [GlassFish](https://en.wikipedia.org/wiki/GlassFish) and [apache tomcat](https://en.wikipedia.org/wiki/Apache_Tomcat) application servers
 
