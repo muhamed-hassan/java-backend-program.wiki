@@ -16,10 +16,6 @@
 
 * [What is a web service?](https://github.com/muhamed-hassan/safe_planet/wiki/What-is-a-web-service%3F)
 
-* [Template of a RESTful interface of a web service](https://github.com/muhamed-hassan/safe_planet/wiki/Template-of-a-RESTful-interface-of-a-web-service)
-
-* [Template of integration with RESTful endpoint(s)](https://github.com/muhamed-hassan/safe_planet/wiki/Template-of-integration-with-RESTful-endpoint(s))
-
 * [RESTful web service design](https://github.com/muhamed-hassan/restful_web-service_design)
 
 * [Template for software architecture of the backend](https://github.com/muhamed-hassan/safe_planet/wiki/Architectural-Components#a-template-for-software-architecture-of-the-backend)
