@@ -30,7 +30,7 @@
 
 # Examples:
 
-* [CRUD operations example using a RESTful web service](https://github.com/muhamed-hassan/customer-service-api)
+* [Example 1 of a RESTful web service](https://github.com/muhamed-hassan/ex01_restful_web-service)
 
 ***
 ***
