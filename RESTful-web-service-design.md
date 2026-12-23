@@ -51,4 +51,8 @@ Use `-` to separate the words of a long name as `user-profiles`, not `user_profi
 
 ***
 
+[Template of the interface of a web service](https://github.com/muhamed-hassan/java-backend-program/wiki/Template-of-the-interface-of-a-web-service)
+
+***
+
 Notes on designing the [web layer](https://github.com/muhamed-hassan/safe_planet/wiki/Architecture-per-application).
