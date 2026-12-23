@@ -12,6 +12,22 @@
 
 # [SOAP](https://en.wikipedia.org/wiki/SOAP)
 
+![523438692](https://github.com/user-attachments/assets/a76f827a-3354-4814-bdad-bf38f8f0ee82)
+
+![523438693](https://github.com/user-attachments/assets/ece0aab8-4083-46e7-89a3-be6b59dc28b1)
+
+![523438694](https://github.com/user-attachments/assets/5d546c91-113d-459b-8a62-d43401b9f9f2)
+
+![523438695](https://github.com/user-attachments/assets/275bb926-c655-41c8-8fab-b41f3101c5a1)
+
+![523438696](https://github.com/user-attachments/assets/6e1ae237-cffa-49a6-a10a-966facfdb5c2)
+
+![523438699](https://github.com/user-attachments/assets/1a8005e7-f4fe-4847-8db7-fd2076c78180)
+
+![523439158](https://github.com/user-attachments/assets/175c34dc-fd3b-4d8b-8cce-b214cdcb725d)
+
+![523439160](https://github.com/user-attachments/assets/1a6324c3-ba87-41bb-b0a1-292923985d44)
+
 ***
 
 # [gRPC](https://en.wikipedia.org/wiki/GRPC)
