@@ -15,8 +15,8 @@
 * [What is XML?](https://en.wikipedia.org/wiki/XML)
 
 * [What is a web service?](https://github.com/muhamed-hassan/safe_planet/wiki/What-is-a-web-service%3F)
-
-* [RESTful web service design](https://github.com/muhamed-hassan/restful_web-service_design)
+  - [RESTful web service design](https://github.com/muhamed-hassan/restful_web-service_design)
+  - [Template of integration contract that integrates 2 backend systems together](https://github.com/muhamed-hassan/java-backend-program/wiki/Template-of-integration-contract-that-integrates-2-backend-systems-together)
 
 * [Template for software architecture of the backend](https://github.com/muhamed-hassan/safe_planet/wiki/Architectural-Components#a-template-for-software-architecture-of-the-backend)
 
